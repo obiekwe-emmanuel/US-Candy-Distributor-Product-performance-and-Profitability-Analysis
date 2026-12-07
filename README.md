@@ -101,7 +101,7 @@ Showcases the KPI calculations and supporting metrics used to evaluate business 
 
 ### 7. Pivot Tables
 
-![US Candy Distributor Pivot Tables](US%20CD%20Pivot%20Tables.png)
+![US Candy Distributor Pivot Tables](US%20CD%20Pivot%20tables.png)
 
 Displays the supporting PivotTables used for the analysis and interactive dashboard development.
 
