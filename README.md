@@ -65,7 +65,7 @@ Key analytical areas:
 
 ### 2. Product Profitability Dashboard
 
-![US Candy Distributor Dashboard 2](Dashboard_Screenshots/US_CD_Dashboard_2.png)
+![US Candy Distributor Dashboard 2](US%20CD%20Dashboard%202.png)
 
 Focuses on gross profit generation and profitability efficiency across products and divisions.
 
@@ -77,31 +77,31 @@ Key analytical areas:
 
 ### 3. Data Model
 
-![US Candy Distributor Data Model](Dashboard_Screenshots/US_CD_Data_Model.png)
+![US Candy Distributor Data Model](US%20CD%20Data%20Model.png)
 
 Illustrates the relationships established between the five source tables: Sales, Products, Targets, Factories, and US_Zips.
 
 ### 4. Executive Summary
 
-![US Candy Distributor Executive Summary](Dashboard_Screenshots/US_CD_Executive_Summary.png)
+![US Candy Distributor Executive Summary](US%20CD%20Executive%20Summary.png)
 
 Provides an overview of the project, dashboard structure, key performance metrics, CPPS methodology, and dashboard filters.
 
 ### 5. Insights and Recommendations
 
-![US Candy Distributor Insights and Recommendations](Dashboard_Screenshots/US_CD_Insights_and_Recommendations.png)
+![US Candy Distributor Insights and Recommendations](US%20CD%20Insights%20and%20Recommendations.png)
 
 Presents the major findings from the analysis and corresponding recommendations for business consideration.
 
 ### 6. KPI Sheet
 
-![US Candy Distributor KPI Sheet](Dashboard_Screenshots/US_CD_KPI_Sheet.png)
+![US Candy Distributor KPI Sheet](US%20CD%20KPI%20Sheet.png)
 
 Showcases the KPI calculations and supporting metrics used to evaluate business performance across the reporting period.
 
 ### 7. Pivot Tables
 
-![US Candy Distributor Pivot Tables](Dashboard_Screenshots/US_CD_Pivot_Tables.png)
+![US Candy Distributor Pivot Tables](US%20CD%20Pivot%20Tables.png)
 
 Displays the supporting PivotTables used for the analysis and interactive dashboard development.
 
