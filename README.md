@@ -47,7 +47,7 @@ The project aims to:
 
 ## Project Screenshots and Dashboard Overview
 
-### 1. Product Performance and Profitability Dashboard
+### 1. Product Performance and Profitability Dashboard 1
 
 ![US Candy Distributor Dashboard 1](US%20CD%20Dashboard%201.png)
 
@@ -63,7 +63,7 @@ Key analytical areas:
 - Monthly sales trends
 - Composite Product Performance Score (CPPS)
 
-### 2. Product Profitability Dashboard
+### 2. Product Performance and Profitability Dashboard 2
 
 ![US Candy Distributor Dashboard 2](US%20CD%20Dashboard%202.png)
 
