@@ -49,7 +49,7 @@ The project aims to:
 
 ### 1. Product Performance and Profitability Dashboard
 
-![US Candy Distributor Dashboard 1](Dashboard_Screenshots/US_CD_Dashboard_1.png)
+![US Candy Distributor Dashboard 1](/US_CD_Dashboard_1.png)
 
 Provides an overview of sales performance and product-level contribution.
 
